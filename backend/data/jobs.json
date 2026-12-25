@@ -1,0 +1,40 @@
+[
+  {
+    "job_id": "J100",
+    "title": "Senior Backend Engineer",
+    "department": "Platform",
+    "location": "London, UK (Hybrid)",
+    "seniority": "Senior",
+    "must_have": [
+      "Python",
+      "4+ years backend experience",
+      "SQL databases",
+      "Cloud (AWS/GCP)"
+    ],
+    "nice_to_have": [
+      "Kafka",
+      "Payments domain",
+      "Docker/Kubernetes"
+    ],
+    "description": "Design and scale the services behind our core transaction platform. Own APIs end to end, mentor mid-level engineers, and work closely with product."
+  },
+  {
+    "job_id": "J200",
+    "title": "AI/ML Engineer (LLM Applications)",
+    "department": "AI Lab",
+    "location": "Remote (UK/EU)",
+    "seniority": "Mid-Senior",
+    "must_have": [
+      "Python",
+      "LLM application development",
+      "RAG",
+      "3+ years ML/AI experience"
+    ],
+    "nice_to_have": [
+      "LangGraph/LangChain",
+      "MLOps",
+      "Kubernetes"
+    ],
+    "description": "Build agentic LLM applications for internal operations, including retrieval pipelines, evaluation harnesses, and tool-using agents."
+  }
+]

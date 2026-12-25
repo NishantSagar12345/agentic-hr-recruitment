@@ -1,0 +1,8 @@
+.env
+kaggle.json
+data/*
+!data/.gitkeep
+__pycache__/
+.pytest_cache/
+.venv/
+approved_drafts.json
